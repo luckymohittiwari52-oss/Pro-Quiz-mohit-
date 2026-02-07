@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pro Quiz</string>
+    <string name="search_hint">Search quizzes...</string>
+    <string name="all_categories">All Categories</string>
+    <string name="select_category">Select Category</string>
+    <string name="question_count">Questions: %d</string>
+    <string name="duration_minutes">Duration: %d min</string>
+    <string name="passing_score">Passing Score: %d%%</string>
+    <string name="start_quiz">Start Quiz</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="submit">Submit</string>
+    <string name="exit">Exit</string>
+    <string name="retry">Retake Quiz</string>
+    <string name="home">Back to Home</string>
+    <string name="no_quizzes">No quizzes found</string>
+    <string name="error">Error</string>
+    <string name="exit_quiz">Exit Quiz</string>
+    <string name="exit_quiz_message">Your progress will be lost. Are you sure?</string>
+    <string name="submit_quiz">Submit Quiz</string>
+    <string name="submit_quiz_message">Are you sure you want to submit? You cannot change answers after submission.</string>
+    <string name="cancel">Cancel</string>
+    <string name="attempt_history">Attempt History</string>
+    <string name="total_attempts">Total Attempts</string>
+    <string name="best_score">Best Score</string>
+    <string name="average_score">Average Score</string>
+</resources>
